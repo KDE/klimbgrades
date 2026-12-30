@@ -75,4 +75,4 @@ msgstr "Filtrlaş…"
 #: Main.qml:232
 msgctxt "Main|"
 msgid "Link Lead and Boulder"
-msgstr "Lead va Boulderʼni boğlaş"
+msgstr "Lead va Boulderni boğlaş"
